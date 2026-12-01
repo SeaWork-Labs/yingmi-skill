@@ -1,0 +1,474 @@
+{
+  "schema_version": "1.3",
+  "title": "投资组合分析报告",
+  "subtitle": "100 万元模拟组合 · 六类资产视角",
+  "as_of": "2026-08-26（演示截面）",
+  "brand": "qieman",
+  "audience": "client",
+  "disclaimer_id": "research",
+  "source_style": "compact",
+  "demo": true,
+  "confidential": false,
+  "sources": [
+    {
+      "id": "demo",
+      "label": "合成演示数据；不对应真实基金、客户或市场",
+      "as_of": "2026-08-26（演示截面）"
+    }
+  ],
+  "summary": {
+    "text": "样例组合由三只不同角色的合成基金构成，境内外权益合计占 45%，境内外固收合计占 40%。基金名称和资产分类只是入口；重仓重合、阶段表现与相关性共同说明风险是否真正分散。",
+    "source_ids": [
+      "demo"
+    ],
+    "claim_type": "analysis",
+    "evidence_status": "analysis",
+    "points": [
+      {
+        "text": "均衡成长混合占组合 45%，单只基金权重是基金层集中度的主要来源。",
+        "source_ids": ["demo"],
+        "claim_type": "analysis",
+        "evidence_status": "analysis"
+      },
+      {
+        "text": "三只基金的前十大重仓中，只有云海科技共同出现；该股票按组合权重估算占组合净资产约 4.5%。",
+        "source_ids": ["demo"],
+        "claim_type": "analysis",
+        "evidence_status": "analysis"
+      },
+      {
+        "text": "相关性使用合成的半年月频样本，只用于演示报告结构，不能外推未来。",
+        "source_ids": ["demo"],
+        "claim_type": "limitation",
+        "evidence_status": "confirmed"
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "label": "组合金额",
+      "value": 100,
+      "unit": "wan_yuan",
+      "as_of": "2026-08-26（演示截面）",
+      "source_ids": [
+        "demo"
+      ],
+      "decimals": 0
+    },
+    {
+      "label": "权益类合计",
+      "value": 0.45,
+      "unit": "percent",
+      "as_of": "2026-08-26（演示截面）",
+      "source_ids": [
+        "demo"
+      ],
+      "decimals": 0
+    },
+    {
+      "label": "固收类合计",
+      "value": 0.4,
+      "unit": "percent",
+      "as_of": "2026-08-26（演示截面）",
+      "source_ids": [
+        "demo"
+      ],
+      "decimals": 0
+    },
+    {
+      "label": "单只最高权重",
+      "value": 0.45,
+      "unit": "percent",
+      "as_of": "2026-08-26（演示截面）",
+      "source_ids": [
+        "demo"
+      ],
+      "decimals": 0
+    },
+    {
+      "label": "前十共同重仓",
+      "value": 1,
+      "unit": "number",
+      "as_of": "2026-08-26（演示截面）",
+      "source_ids": [
+        "demo"
+      ],
+      "decimals": 0
+    }
+  ],
+  "sections": [
+    {
+      "title": "一、组合中的三只基金",
+      "takeaway": {
+        "text": "三只合成基金分别承担权益增强、均衡配置和固收缓冲角色；角色不同不代表底层持仓一定没有重合。",
+        "source_ids": ["demo"],
+        "claim_type": "analysis",
+        "evidence_status": "analysis"
+      },
+      "chart": {
+        "type": "bar",
+        "title": "基金权重分布",
+        "labels": ["均衡成长混合", "稳健价值混合", "多资产增强债券"],
+        "series": [
+          {
+            "name": "组合权重",
+            "values": [0.45, 0.35, 0.2]
+          }
+        ],
+        "unit": "percent",
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": ["demo"],
+        "note": "全部名称、权重和数据均为合成演示，不对应真实基金或客户。"
+      },
+      "paragraphs": [
+        {
+          "text": "均衡成长混合占组合 45%，模拟股票仓位较高，主要覆盖境内权益和海外权益；它既是预期收益来源，也是单只基金权重最大的风险来源。",
+          "source_ids": ["demo"],
+          "claim_type": "illustration",
+          "evidence_status": "confirmed"
+        },
+        {
+          "text": "稳健价值混合占组合 35%，模拟持仓同时覆盖权益、固收和现金。多资产增强债券占 20%，固收权重更高，同时含有权益和商品；仅凭“债券”名称不能确认它与权益基金的相关性较低。",
+          "source_ids": ["demo"],
+          "claim_type": "illustration",
+          "evidence_status": "confirmed"
+        },
+        {
+          "text": "45%、35%、20% 的权重让三只基金都有能力影响组合，但影响并不对称。均衡成长混合既有最高权重，又承担较多权益暴露；它的净值变化更可能改变组合短期波动。多资产增强债券权重较低，能否形成缓冲还要看底层资产和相关性，不能只看基金数量。",
+          "source_ids": ["demo"],
+          "claim_type": "analysis",
+          "evidence_status": "analysis"
+        }
+      ],
+      "table": {
+        "columns": ["基金", "组合权重", "主要角色", "需要观察"],
+        "rows": [
+          ["均衡成长混合", "45%", "权益增强", "单只权重与成长行业暴露"],
+          ["稳健价值混合", "35%", "均衡配置", "与第一只基金的共同持仓"],
+          ["多资产增强债券", "20%", "固收缓冲", "权益仓位与压力期相关性"]
+        ],
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": ["demo"]
+      }
+    },
+    {
+      "title": "二、资产配置结构",
+      "takeaway": {
+        "text": "样例组合的权益合计为 45%，固收合计为 40%；剩余部分由商品和现金构成。",
+        "source_ids": ["demo"],
+        "claim_type": "fact",
+        "evidence_status": "observed"
+      },
+      "chart": {
+        "type": "donut",
+        "title": "六大类资产占比",
+        "labels": [
+          "境内权益",
+          "境内固收",
+          "海外权益",
+          "海外固收",
+          "商品",
+          "现金"
+        ],
+        "series": [
+          {
+            "name": "当前权重",
+            "values": [
+              0.3,
+              0.35,
+              0.15,
+              0.05,
+              0.05,
+              0.1
+            ]
+          }
+        ],
+        "unit": "percent",
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": [
+          "demo"
+        ],
+        "asset_keys": [
+          "equity",
+          "fixedIncome",
+          "overseasEquity",
+          "overseasFixedIncome",
+          "commodity",
+          "cash"
+        ],
+        "note": "完整穿透的演示结构；未知资产不得自动视为现金或零。"
+      },
+      "paragraphs": [
+        {
+          "text": "六大类资产描述底层风险暴露，不等于三只基金的产品分类。境内权益和海外权益共同影响股票波动，境内外固收提供另一类收益来源；商品和现金的作用也需要结合实际标的和流动性判断。",
+          "source_ids": ["demo"],
+          "claim_type": "analysis",
+          "evidence_status": "analysis"
+        },
+        {
+          "text": "按 100 万元模拟金额理解，权益类约为 45 万元，固收类约为 40 万元，商品和现金合计约为 15 万元。金额只用于说明权重，不代表任何客户的实际资产。权益仍是最大的单一风险来源，但组合并非只有股票风险。",
+          "source_ids": ["demo"],
+          "claim_type": "illustration",
+          "evidence_status": "confirmed"
+        },
+        {
+          "text": "现金占比 10% 不自动等于应急资金充足，海外固收也不自动等于低波动。实际诊断还需核对基金的币种、是否对冲、赎回到账和底层债券风险；本例没有提供这些资料，不评价流动性是否匹配特定投资者。",
+          "source_ids": ["demo"],
+          "claim_type": "limitation",
+          "evidence_status": "confirmed"
+        }
+      ]
+    },
+    {
+      "title": "三、重仓重合与行业暴露",
+      "takeaway": {
+        "text": "三只基金的前十大重仓中，只有云海科技共同出现；共同持有不代表风险相同，还要结合各基金的持仓比例。",
+        "source_ids": ["demo"],
+        "claim_type": "analysis",
+        "evidence_status": "analysis"
+      },
+      "chart": {
+        "type": "bar",
+        "title": "共同重仓股云海科技占各基金净资产比例",
+        "labels": ["均衡成长混合", "稳健价值混合", "多资产增强债券"],
+        "series": [
+          {
+            "name": "云海科技",
+            "values": [0.072, 0.031, 0.01]
+          }
+        ],
+        "unit": "percent",
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": ["demo"],
+        "note": "合成演示数据。按组合权重估算，云海科技约占组合净资产 4.5%；前十之外的共同持仓没有计入。"
+      },
+      "paragraphs": [
+        {
+          "text": "均衡成长混合的前十大偏向科技和医药，稳健价值混合更偏金融、制造和公用事业，多资产增强债券的股票仓位较低。云海科技分别占三只基金净资产的 7.2%、3.1% 和 1.0%，按组合权重估算约占组合净资产 4.5%。",
+          "source_ids": ["demo"],
+          "claim_type": "illustration",
+          "evidence_status": "confirmed"
+        },
+        {
+          "text": "前十大重仓只覆盖部分持仓。“只有一只共同重仓”不能证明全部底层资产都不重合，行业配置、完整持仓和报告日期仍需一起核对。",
+          "source_ids": ["demo"],
+          "claim_type": "limitation",
+          "evidence_status": "confirmed"
+        },
+        {
+          "text": "共同重仓约占组合净资产 4.5%，说明这一只股票会同时影响三个基金，但当前证据不足以把整个组合定义为高重合。更值得继续观察的是：均衡成长混合与稳健价值混合是否在前十之外持有相同科技公司，以及市场压力期行业相关性是否上升。",
+          "source_ids": ["demo"],
+          "claim_type": "analysis",
+          "evidence_status": "analysis"
+        }
+      ],
+      "table": {
+        "columns": ["基金", "模拟前五大重仓", "行业侧重"],
+        "rows": [
+          ["均衡成长混合", "云海科技、启明医药、远航消费、星辰软件、华夏装备", "科技、医药、消费"],
+          ["稳健价值混合", "岭南银行、国信能源、云海科技、中原制造、民生公用", "金融、制造、公用事业"],
+          ["多资产增强债券", "华东转债、稳健金融债、云海科技、先进材料、央企红利", "固收为主、少量权益"]
+        ],
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": ["demo"]
+      }
+    },
+    {
+      "title": "四、阶段表现与风险差异",
+      "takeaway": {
+        "text": "样例期内，均衡成长混合收益弹性和波动更高，多资产增强债券的收益和回撤更低；角色差异需要同时看收益与风险。",
+        "source_ids": ["demo"],
+        "claim_type": "analysis",
+        "evidence_status": "analysis"
+      },
+      "chart": {
+        "type": "bar",
+        "title": "近一年收益率（合成数据）",
+        "labels": ["均衡成长混合", "稳健价值混合", "多资产增强债券"],
+        "series": [
+          {
+            "name": "近一年收益率",
+            "values": [0.086, 0.052, 0.031]
+          }
+        ],
+        "unit": "percent",
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": ["demo"],
+        "note": "三只基金类别不同，本图只比较合成的历史绝对收益，不比较同类排名。"
+      },
+      "paragraphs": [
+        {
+          "text": "近一年合成收益分别为 8.6%、5.2% 和 3.1%；对应的合成最大回撤分别为 -13.8%、-8.4% 和 -3.2%。更高收益伴随更深回撤，不能只根据收益率判断哪只基金更适合组合。",
+          "source_ids": ["demo"],
+          "claim_type": "illustration",
+          "evidence_status": "confirmed"
+        },
+        {
+          "text": "均衡成长混合的收益最高，同时波动率和最大回撤也最高；多资产增强债券的收益较低，波动和回撤更浅。稳健价值混合位于两者之间。这个梯度与三只基金承担的角色一致，但一年样本不足以证明这种排序会长期保持。",
+          "source_ids": ["demo"],
+          "claim_type": "analysis",
+          "evidence_status": "analysis"
+        },
+        {
+          "text": "本例没有组合净值序列，也没有计算各基金对组合收益或回撤的贡献，不能把单基金收益按权重相加后写成组合实际收益。完整诊断取得同区间净值后，应再比较组合路径、回撤发生时间和压力阶段表现。",
+          "source_ids": ["demo"],
+          "claim_type": "limitation",
+          "evidence_status": "confirmed"
+        }
+      ],
+      "table": {
+        "columns": ["基金", "近一年收益", "波动率", "最大回撤", "组合角色"],
+        "rows": [
+          ["均衡成长混合", "8.6%", "18.4%", "-13.8%", "权益增强"],
+          ["稳健价值混合", "5.2%", "12.1%", "-8.4%", "均衡配置"],
+          ["多资产增强债券", "3.1%", "4.8%", "-3.2%", "固收缓冲"]
+        ],
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": ["demo"]
+      }
+    },
+    {
+      "title": "五、基金相关性",
+      "takeaway": {
+        "text": "样例中两只混合基金的相关性更高，多资产增强债券与它们的相关性较低，但并不等于压力期一定反向上涨。",
+        "source_ids": ["demo"],
+        "claim_type": "analysis",
+        "evidence_status": "analysis"
+      },
+      "chart": {
+        "type": "heatmap",
+        "title": "相关性矩阵（合成数据）",
+        "labels": [
+          "均衡成长混合",
+          "稳健价值混合",
+          "多资产增强债券"
+        ],
+        "series": [
+          {
+            "name": "均衡成长混合",
+            "values": [
+              1,
+              0.72,
+              0.28
+            ]
+          },
+          {
+            "name": "稳健价值混合",
+            "values": [
+              0.72,
+              1,
+              0.22
+            ]
+          },
+          {
+            "name": "多资产增强债券",
+            "values": [
+              0.28,
+              0.22,
+              1
+            ]
+          }
+        ],
+        "unit": "number",
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": [
+          "demo"
+        ],
+        "note": "演示样本：2026-01 至 2026-06、月频。相关性会随时间变化，不代表因果关系。"
+      },
+      "paragraphs": [
+        {
+          "text": "均衡成长混合与稳健价值混合的合成相关系数为 0.72，多资产增强债券与前两只分别为 0.28 和 0.22。相关性依赖样本区间；半年月频样本较短，报告只描述本次结果，不写成长期稳定关系。",
+          "source_ids": ["demo"],
+          "claim_type": "limitation",
+          "evidence_status": "confirmed"
+        },
+        {
+          "text": "从本次样本看，两只混合基金更容易同向变化，多资产增强债券提供了不同的历史路径。这种差异支持它承担缓冲角色，但低相关不等于负相关，也不保证三只基金在市场压力期不会同时下跌。",
+          "source_ids": ["demo"],
+          "claim_type": "analysis",
+          "evidence_status": "analysis"
+        }
+      ]
+    },
+    {
+      "title": "六、主要风险与关注事项",
+      "takeaway": {
+        "text": "样例组合已有多类资产，但仍需分别评估单只权重、共同持仓、海外市场和流动性风险。",
+        "source_ids": ["demo"],
+        "claim_type": "analysis",
+        "evidence_status": "analysis"
+      },
+      "table": {
+        "columns": [
+          "观察",
+          "解释",
+          "下一步"
+        ],
+        "rows": [
+          [
+            "权益占比 45%",
+            "主要波动来源之一",
+            "确认资金期限与可接受回撤"
+          ],
+          [
+            "海外资产占比 20%",
+            "涉及境外市场与汇率暴露",
+            "核对实际币种与对冲情况"
+          ],
+          [
+            "现金占比 10%",
+            "对应 10 万元的流动性储备",
+            "核对家庭应急需求"
+          ],
+          [
+            "未做未来模拟",
+            "本例只讨论结构与相关性",
+            "如需模拟，先确认期限及模型假设"
+          ]
+        ],
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": [
+          "demo"
+        ]
+      },
+      "paragraphs": [
+        {
+          "text": "当前组合已经覆盖多类资产，主要风险仍集中在三处：均衡成长混合占 45%，权益类合计占 45%，共同重仓云海科技约占组合净资产 4.5%。这三项分别对应基金层、资产层和证券层，不能用一个“已分散”或“未分散”的标签替代。",
+          "source_ids": ["demo"],
+          "claim_type": "analysis",
+          "evidence_status": "analysis"
+        },
+        {
+          "text": "如果目标是降低短期波动，后续应先确认可接受回撤和资金期限，再检查权益暴露与固收缓冲是否匹配；如果目标是减少重复持仓，应继续取得完整持仓或至少同报告期的行业配置。改善方向来自目标约束，不直接推出替换某只基金或精确调仓比例。",
+          "source_ids": ["demo"],
+          "claim_type": "analysis",
+          "evidence_status": "analysis"
+        },
+        {
+          "text": "本例未提供投资者风险测评、真实交易规则、费用、税费和未来现金流，也没有运行历史组合回测或蒙特卡洛模拟。报告只能说明结构和观察重点，不能判断组合是否适合特定投资者。",
+          "source_ids": ["demo"],
+          "claim_type": "limitation",
+          "evidence_status": "confirmed"
+        }
+      ]
+    }
+  ],
+  "risk_notes": [
+    {
+      "text": "本页全部数据为合成样例，仅验证交付和排版，不代表真实产品、市场或客户情况。",
+      "claim_type": "illustration",
+      "evidence_status": "confirmed"
+    },
+    {
+      "text": "历史表现与模型假设均不构成未来收益承诺，实际决策需结合风险承受能力、资金期限和流动性需求。",
+      "claim_type": "analysis",
+      "evidence_status": "analysis",
+      "source_ids": [
+        "demo"
+      ],
+      "as_of": "2026-08-26（演示截面）"
+    }
+  ],
+  "chart_interaction": true
+}

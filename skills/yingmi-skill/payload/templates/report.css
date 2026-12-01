@@ -1,0 +1,45 @@
+/* Screen reading. All presentation colours and fonts are maintained in tokens.json. */
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:32px 16px;background:var(--canvas);color:var(--ink);font-family:var(--font-sans);font-size:15px;line-height:1.75}
+main{max-width:880px;margin:auto;background:var(--card);padding:42px 54px;border-radius:8px}h1,h2,h3,th{font-weight:600}h1{font-size:29px;line-height:1.4;margin:12px 0}h2{font-size:20px;color:var(--ink-title);line-height:1.5;margin:26px 0 12px}h3{font-size:16px;color:var(--ink-title);margin:18px 0 8px}p{margin:10px 0}a{color:var(--brand-hover)}a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.report-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}.logo{width:112px;height:auto;object-fit:contain;object-position:left}.logo[data-brand="co-brand"]{width:204px}.meta{font-size:12px;color:var(--ink-secondary)}.report-hero{padding-bottom:16px;border-bottom:1px solid var(--divider-blue-soft)}.data-scope,.subtitle,.eyebrow{font-size:12px;color:var(--ink-secondary);line-height:1.7;margin:6px 0}.badge,.demo-banner{font-size:12px;background:var(--warning-soft);color:var(--ink);padding:8px 12px}.demo-banner{margin-bottom:16px}
+.summary{margin:22px 0;padding:0 0 18px;border-bottom:1px solid var(--divider-blue-soft)}.summary h2{margin:0 0 10px}.summary-lead{font-size:17px;font-weight:600;color:var(--ink-title);line-height:1.75}.summary-points{padding-left:1.2em;margin:12px 0 0}.summary-points li{margin:6px 0}
+.metrics-section{margin:22px 0}.block-title{font-size:17px;margin:0 0 12px}.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.metric{padding:14px;background:var(--card-blue-tint);border-radius:4px}.metric-label{font-size:13px;color:var(--ink-secondary)}.metric-value{font-family:var(--font-number);font-size:25px;font-weight:600;color:var(--ink-title);font-variant-numeric:tabular-nums}.metric-foot{font-size:12px;color:var(--ink-secondary)}.secondary-metrics{margin:14px 0}
+.section{margin:28px 0 0}.section h2{padding-bottom:8px;border-bottom:1px solid var(--divider-blue-soft)}.takeaway{font-weight:600;color:var(--ink-title)}.prose{line-height:1.8}.key-points{padding-left:1.2em}.key-points li{margin:8px 0}
+.table-wrap{overflow-x:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.7}th{text-align:left;color:var(--ink-title);background:var(--card-blue-tint);padding:10px 12px;border-bottom:1px solid var(--border)}td{padding:10px 12px;border-bottom:1px solid var(--divider-blue-soft);vertical-align:top;overflow-wrap:anywhere}td.numeric{font-family:var(--font-number);text-align:right;font-variant-numeric:tabular-nums}th.numeric{text-align:right}.chart-data table{font-size:12px}
+figure{margin:14px 0}.chart-block{position:relative;margin:18px 0}figcaption{font-size:14px;font-weight:600;color:var(--ink-title);margin:0 0 8px}.chart{width:100%;height:auto;min-height:0}.chart-svg{display:block;width:100%;height:auto;font-family:var(--font-sans)}.chart-svg .num{font-family:var(--font-number);font-variant-numeric:tabular-nums}.chart-note,.source-note{font-size:12px;line-height:1.65;color:var(--ink-secondary);margin:5px 0}.chart-scroll-hint{display:none;font-size:12px;color:var(--ink-secondary)}.chart-data{font-size:12px;color:var(--ink-secondary);margin:8px 0}.report-image{display:block;max-width:100%;height:auto}
+.comparison-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.comparison-column{background:var(--card-blue-tint);padding:14px 18px}.comparison-column h3{margin:0 0 8px}.comparison-column ul{padding-left:1.2em}.comparison-column li{margin:8px 0}
+.risk{padding:16px 20px;background:var(--card-blue-tint);border-left:2px solid var(--brand-hover);margin:28px 0 16px}.risk h2{font-size:16px;margin:0 0 8px}.risk p{font-size:13px;line-height:1.75;margin:6px 0}.sources{margin-top:16px}.sources h2{font-size:14px;margin:0 0 8px}.sources-list{font-size:12px;color:var(--ink-secondary);padding-left:1.5em;margin:0}.sources-list li{margin:4px 0;padding:2px 0;scroll-margin-top:24px}.sources-list li:target{background:var(--brand-pale)}.source-method{font-size:12px}.external-source{white-space:nowrap;margin-left:6px}.citation{font-size:10px;margin-left:3px}.appendix{border-top:1px solid var(--divider-blue-soft)}.appendix h2{font-size:16px}
+@media screen and (max-width:640px){body{padding:0}main{padding:22px 18px;border-radius:0}h1{font-size:23px}.report-header{gap:12px}.logo{width:96px}.logo[data-brand="co-brand"]{width:175px}.meta{font-size:11px}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric-value{font-size:22px}.comparison-grid{grid-template-columns:1fr}.chart{overflow-x:auto;overscroll-behavior-inline:contain}.chart-svg{width:800px;min-width:800px;max-width:none}.chart-scroll-hint{display:block}table{min-width:420px}}
+
+/* 图表交互浮层。全部是覆盖在静态 SVG 之上的绝对定位元素，不参与文档流，
+   因此无脚本、打印与 PDF 导出时报告版式与构建结果完全一致。 */
+.chart-block{position:relative}
+.chart-block[data-interactive] .chart-svg{cursor:crosshair;touch-action:pan-y}
+.chart-block[data-panning] .chart-svg{cursor:grabbing;touch-action:none}
+.chart-toolbar{position:absolute;top:0;right:0;z-index:3;display:flex;gap:4px;opacity:0;transition:opacity .15s ease}
+.chart-block:hover .chart-toolbar,.chart-toolbar:focus-within{opacity:1}
+.chart-tool{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;border-radius:6px;background:var(--brand-pale);color:var(--brand)}
+.chart-tool:hover{background:var(--brand-soft)}
+.chart-tool:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.chart-tool svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.chart-tooltip{position:absolute;left:0;top:0;z-index:4;min-width:132px;max-width:280px;padding:8px 10px;border:1px solid var(--brand-light);border-radius:8px;background:var(--card);color:var(--ink-title);font-size:12px;line-height:1.6;pointer-events:none;visibility:hidden}
+.chart-tooltip[data-visible="true"]{visibility:visible}
+.chart-tip-head{font-weight:600;margin-bottom:3px}
+.chart-tip-row{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.chart-tip-dot{width:8px;height:8px;border-radius:50%;flex:none}
+.chart-tip-name{color:var(--ink-secondary)}
+.chart-tip-value{margin-left:auto;padding-left:10px;font-family:var(--font-number);font-variant-numeric:tabular-nums;font-weight:600}
+.chart-crosshair{position:absolute;width:1px;background:var(--brand-light);pointer-events:none;visibility:hidden}
+.chart-crosshair[data-visible]{visibility:visible}
+.chart-marker{position:absolute;width:9px;height:9px;margin:-5px 0 0 -5px;border:2px solid var(--brand);border-radius:50%;background:var(--card);pointer-events:none;visibility:hidden}
+.chart-marker[data-visible]{visibility:visible}
+.chart-svg [data-slice],.chart-svg [data-cell]{cursor:pointer}
+.chart-svg [data-cell]:hover,.chart-svg [data-cell]:focus-visible,.chart-svg [data-slice]:focus-visible{stroke:var(--ink-title);stroke-width:1.5;outline:none}
+/* 数值标签压在色块正中，让出指针命中，否则悬停到的是文字而不是它标注的色块。 */
+.chart-svg text{pointer-events:none}
+.source-note,.chart-note{font-size:12px;color:var(--ink-tertiary)}
+@media (pointer:coarse){
+  .chart-toolbar{position:static;justify-content:flex-end;margin-top:4px;opacity:1}
+}
+
+.citation a{color:var(--brand-hover)}

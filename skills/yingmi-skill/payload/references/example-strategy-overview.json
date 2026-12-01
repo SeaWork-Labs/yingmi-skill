@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.3",
+  "title": "示例策略研究报告",
+  "subtitle": "仅用于理解报告结构与检查渲染，不对应真实策略",
+  "brand": "yingmi",
+  "demo": true,
+  "audience": "client",
+  "disclaimer_id": "research",
+  "source_style": "compact",
+  "generated_at": "2026-08-26",
+  "as_of": "2026-07-31",
+  "sources": [
+    {
+      "id": "nav",
+      "label": "合成示例净值序列（非真实产品数据）",
+      "kind": "user",
+      "as_of": "2026-07-31"
+    },
+    {
+      "id": "calc",
+      "label": "基于合成净值的区间收益与回撤",
+      "kind": "derived",
+      "as_of": "2026-07-31",
+      "based_on": [
+        "nav"
+      ],
+      "method": "区间为 2025-08-31 至 2026-07-31；区间收益 = 末值 / 初值 - 1；每期回撤 = 当期净值 / 截至当期的历史最高净值 - 1。最大回撤取序列最低值。只有月末观测，不代表真实日度最大回撤；不作年化。"
+    },
+    {
+      "id": "assets",
+      "label": "合成示例资产组成（完整四类截面）",
+      "kind": "user",
+      "as_of": "2026-07-31"
+    }
+  ],
+  "summary": {
+    "text": "本示例策略以固定收益资产为主，兼有权益和商品配置。观察期内净值总体上升，并出现阶段性回撤；月末数据无法完整反映期间波动，不能用于判断日度最大损失。",
+    "source_ids": [
+      "nav",
+      "assets"
+    ],
+    "claim_type": "analysis",
+    "evidence_status": "analysis"
+  },
+  "metrics": [
+    {
+      "label": "样例区间收益（非年化）",
+      "value": 0.045,
+      "unit": "percent",
+      "as_of": "2026-07-31",
+      "source_ids": [
+        "calc"
+      ],
+      "group": "样例区间表现"
+    },
+    {
+      "label": "样例月末观测最大回撤",
+      "value": -0.00592885375494071,
+      "unit": "percent",
+      "as_of": "2026-07-31",
+      "source_ids": [
+        "calc"
+      ],
+      "group": "样例区间表现"
+    },
+    {
+      "label": "合成净值观测点",
+      "value": 12,
+      "unit": "number",
+      "decimals": 0,
+      "as_of": "2026-07-31",
+      "source_ids": [
+        "nav"
+      ],
+      "priority": "secondary"
+    }
+  ],
+  "sections": [
+    {
+      "title": "一、业绩表现",
+      "takeaway": {
+        "text": "合成序列从 1.000 变化到 1.045，中间存在阶段性回落。",
+        "source_ids": [
+          "nav"
+        ],
+        "claim_type": "fact",
+        "evidence_status": "confirmed"
+      },
+      "chart": {
+        "type": "line",
+        "title": "样例月末净值",
+        "unit": "number",
+        "y_axis_scale": "data",
+        "labels": [
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07"
+        ],
+        "series": [
+          {
+            "name": "合成净值",
+            "values": [
+              1,
+              1.008,
+              1.012,
+              1.006,
+              1.017,
+              1.02,
+              1.018,
+              1.025,
+              1.032,
+              1.03,
+              1.038,
+              1.045
+            ]
+          }
+        ],
+        "as_of": "2026-07-31",
+        "source_ids": [
+          "nav"
+        ],
+        "note": "纵轴按数据范围放大，并非零起点。全部点位为虚构演示；未取得基准数据，不补基准曲线。"
+      }
+    },
+    {
+      "title": "二、回撤风险",
+      "chart": {
+        "type": "line",
+        "title": "样例月末观测回撤",
+        "unit": "percent",
+        "labels": [
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07"
+        ],
+        "series": [
+          {
+            "name": "距历史高点的回撤",
+            "values": [
+              0,
+              0,
+              0,
+              -0.00592885,
+              0,
+              0,
+              -0.00196078,
+              0,
+              0,
+              -0.00193798,
+              0,
+              0
+            ]
+          }
+        ],
+        "as_of": "2026-07-31",
+        "source_ids": [
+          "calc"
+        ],
+        "note": "回撤由同一合成序列推导；月末数据可能遗漏月内更深回撤。"
+      }
+    },
+    {
+      "title": "三、资产配置",
+      "takeaway": {
+        "text": "样例以境内固定收益为主，仍保留权益与商品暴露。",
+        "source_ids": [
+          "assets"
+        ],
+        "claim_type": "fact",
+        "evidence_status": "confirmed"
+      },
+      "chart": {
+        "type": "donut",
+        "title": "样例资产组成",
+        "unit": "percent",
+        "labels": [
+          "境内固收",
+          "境内权益",
+          "商品",
+          "现金"
+        ],
+        "asset_keys": [
+          "fixedIncome",
+          "equity",
+          "commodity",
+          "cash"
+        ],
+        "series": [
+          {
+            "name": "权重",
+            "values": [
+              0.8,
+              0.15,
+              0.03,
+              0.02
+            ]
+          }
+        ],
+        "as_of": "2026-07-31",
+        "source_ids": [
+          "assets"
+        ],
+        "note": "完整合成截面，合计 100%；不代表任何真实产品的当前或历史配置。"
+      }
+    },
+    {
+      "title": "四、适用条件",
+      "comparison": [
+        {
+          "title": "值得进一步核对的条件",
+          "items": [
+            {
+              "text": "是否接受固定收益之外的权益与商品风险暴露。",
+              "source_ids": [
+                "assets"
+              ],
+              "claim_type": "scenario",
+              "evidence_status": "analysis"
+            },
+            {
+              "text": "是否理解历史观察存在回撤，且公开表现不等于个人收益。",
+              "source_ids": [
+                "calc"
+              ],
+              "claim_type": "analysis",
+              "evidence_status": "analysis"
+            }
+          ]
+        },
+        {
+          "title": "不能据此作出的判断",
+          "items": [
+            {
+              "text": "不能仅凭这个样例判断任何客户的正式适当性。",
+              "source_ids": [
+                "assets"
+              ],
+              "claim_type": "limitation",
+              "evidence_status": "confirmed"
+            },
+            {
+              "text": "不能根据月末合成序列承诺收益、推断日度最大损失或制定买卖指令。",
+              "source_ids": [
+                "nav",
+                "calc"
+              ],
+              "claim_type": "limitation",
+              "evidence_status": "confirmed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "资料范围与局限",
+      "role": "appendix",
+      "bullets": [
+        {
+          "text": "样例不含费用、基准、真实日度净值或调仓流水，不据此计算超额收益、真实日度风险或调仓归因。",
+          "source_ids": [
+            "nav"
+          ],
+          "claim_type": "limitation",
+          "evidence_status": "confirmed"
+        }
+      ]
+    }
+  ],
+  "risk_notes": [
+    {
+      "text": "本报告全部数据为合成示例，不代表真实基金、策略或客户，不可用于投资研究结论、推荐或交易。真实报告须使用当前已核验数据并保留必要风险披露。",
+      "claim_type": "illustration",
+      "evidence_status": "confirmed"
+    }
+  ],
+  "chart_interaction": true
+}

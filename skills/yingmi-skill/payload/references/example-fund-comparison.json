@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.3",
+  "title": "基金比较报告",
+  "subtitle": "示例基金 A / 示例基金 B · 同一观察区间",
+  "as_of": "2026-08-26（演示截面）",
+  "brand": "yingmi",
+  "audience": "client",
+  "disclaimer_id": "research",
+  "source_style": "compact",
+  "demo": true,
+  "confidential": false,
+  "sources": [
+    {
+      "id": "demo",
+      "label": "合成演示数据；不对应真实基金、客户或市场",
+      "as_of": "2026-08-26（演示截面）"
+    }
+  ],
+  "summary": {
+    "text": "样例 A 的区间收益较高，也承受了更深的回撤；样例 B 的波动较低。仅凭收益无法确定哪只基金更适合，仍需结合投资期限与可接受的损失程度。",
+    "source_ids": [
+      "demo"
+    ],
+    "claim_type": "analysis",
+    "evidence_status": "analysis"
+  },
+  "metrics": [
+    {
+      "label": "样例 A · 区间收益",
+      "value": 0.082,
+      "unit": "percent",
+      "as_of": "2026-08-26（演示截面）",
+      "source_ids": [
+        "demo"
+      ]
+    },
+    {
+      "label": "样例 B · 区间收益",
+      "value": 0.049,
+      "unit": "percent",
+      "as_of": "2026-08-26（演示截面）",
+      "source_ids": [
+        "demo"
+      ]
+    },
+    {
+      "label": "样例 A · 最大回撤",
+      "value": -0.091,
+      "unit": "percent",
+      "as_of": "2026-08-26（演示截面）",
+      "source_ids": [
+        "demo"
+      ]
+    },
+    {
+      "label": "样例 B · 夏普比率",
+      "value": null,
+      "unit": "ratio",
+      "as_of": "2026-08-26（演示截面）",
+      "source_ids": [
+        "demo"
+      ],
+      "missing_reason": "演示底稿未提供；不推算、不补零"
+    }
+  ],
+  "sections": [
+    {
+      "title": "一、基本比较",
+      "table": {
+        "columns": [
+          "指标",
+          "样例 A",
+          "样例 B"
+        ],
+        "rows": [
+          [
+            "观察区间",
+            "2026-01 至 2026-06",
+            "2026-01 至 2026-06"
+          ],
+          [
+            "累计收益",
+            "8.20%",
+            "4.90%"
+          ],
+          [
+            "最大回撤",
+            "-9.10%",
+            "-4.30%"
+          ],
+          [
+            "年化波动率",
+            "15.60%",
+            "8.20%"
+          ],
+          [
+            "适用条件",
+            "能接受较大波动，仍需核验期限",
+            "更关注波动控制，仍可能亏损"
+          ]
+        ],
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": [
+          "demo"
+        ]
+      }
+    },
+    {
+      "title": "二、收益表现",
+      "chart": {
+        "type": "line",
+        "title": "累计收益路径（合成数据）",
+        "labels": [
+          "1月",
+          "2月",
+          "3月",
+          "4月",
+          "5月",
+          "6月"
+        ],
+        "series": [
+          {
+            "name": "样例 A",
+            "values": [
+              0,
+              0.025,
+              0.015,
+              0.054,
+              0.063,
+              0.082
+            ]
+          },
+          {
+            "name": "样例 B",
+            "values": [
+              0,
+              0.014,
+              0.009,
+              0.025,
+              0.033,
+              0.049
+            ]
+          }
+        ],
+        "unit": "percent",
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": [
+          "demo"
+        ],
+        "note": "同一起点、同一区间；折线仅展示合成样例，不用于外推未来。"
+      }
+    },
+    {
+      "title": "三、风险比较",
+      "chart": {
+        "type": "bar",
+        "title": "最大回撤对照（合成数据）",
+        "labels": [
+          "样例 A",
+          "样例 B"
+        ],
+        "series": [
+          {
+            "name": "最大回撤",
+            "values": [
+              -0.091,
+              -0.043
+            ]
+          }
+        ],
+        "unit": "percent",
+        "as_of": "2026-08-26（演示截面）",
+        "source_ids": [
+          "demo"
+        ],
+        "note": "柱图仅比较同口径最大回撤；年化波动率保留在上方表格中，避免把含义不同的风险指标画在同一数轴。"
+      }
+    }
+  ],
+  "risk_notes": [
+    {
+      "text": "本页全部数据为合成样例，仅验证交付和排版，不代表真实产品、市场或客户情况。",
+      "claim_type": "illustration",
+      "evidence_status": "confirmed"
+    },
+    {
+      "text": "历史表现与模型假设均不构成未来收益承诺，实际决策需结合风险承受能力、资金期限和流动性需求。",
+      "claim_type": "analysis",
+      "evidence_status": "analysis",
+      "source_ids": [
+        "demo"
+      ],
+      "as_of": "2026-08-26（演示截面）"
+    },
+    {
+      "text": "补齐份额类别、费用、基金经理任职区间及风险测评后，再评估适配差异。本例未联网查询，也未形成任何交易建议。",
+      "source_ids": [
+        "demo"
+      ],
+      "claim_type": "limitation",
+      "evidence_status": "confirmed",
+      "as_of": "2026-08-26（演示截面）"
+    }
+  ],
+  "chart_interaction": true
+}
